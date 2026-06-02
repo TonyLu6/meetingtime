@@ -1,0 +1,21 @@
+{
+  "name": "meetingtime",
+  "version": "1.0.0",
+  "description": "模拟 12 人公司核心团队 + 理性反对者的产品圆桌会议：多轮多维度辩论一个创意，每轮与你对齐，产出议论纲领 HTML + 给 superpowers /brainstorm 的项目需求描述。内置 126 个 wshobson 专家提示词，完全自包含。",
+  "author": {
+    "name": "TonyLu6",
+    "url": "https://github.com/TonyLu6"
+  },
+  "homepage": "https://github.com/TonyLu6/meetingtime",
+  "repository": "https://github.com/TonyLu6/meetingtime",
+  "license": "MIT",
+  "keywords": [
+    "product",
+    "brainstorming",
+    "multi-agent",
+    "roundtable",
+    "planning",
+    "boardroom",
+    "team-simulation"
+  ]
+}

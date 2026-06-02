@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- meetingtime 议论纲领模板。填充时：替换 {{...}} 占位；每轮复制 .round 区块；每位发言复制 .speaker 卡片。 -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{产品创意}} · 圆桌议论纲领</title>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel2:#1d2129; --line:#2a2f3a;
+    --txt:#e6e9ef; --muted:#9aa3b2; --accent:#5b8cff; --ok:#3fb950;
+    --warn:#d29922; --decide:#a371f7; --oppose:#f85149;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);
+    font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+  .wrap{max-width:980px;margin:0 auto;padding:32px 20px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:28px}
+  h1{font-size:24px;margin:0 0 8px}
+  .meta{color:var(--muted);font-size:13px}
+  .badges{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+  .badge{background:var(--panel2);border:1px solid var(--line);border-radius:999px;
+    padding:3px 11px;font-size:12px;color:var(--muted)}
+  .badge.oppose{border-color:var(--oppose);color:var(--oppose)}
+  .badge.host{border-color:var(--accent);color:var(--accent)}
+  .round{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:22px 22px 8px;margin-bottom:24px}
+  .round h2{font-size:18px;margin:0 0 4px}
+  .topic{color:var(--muted);font-size:13px;margin-bottom:16px}
+  .speaker{background:var(--panel2);border:1px solid var(--line);border-radius:10px;
+    padding:12px 14px;margin:10px 0}
+  .speaker .who{font-weight:600;font-size:13px;color:var(--accent);margin-bottom:4px}
+  .speaker .pts{margin:0;padding-left:18px}
+  .speaker .pts li{margin:2px 0}
+  .speaker.oppose{border-color:var(--oppose);background:rgba(248,81,73,.06)}
+  .speaker.oppose .who{color:var(--oppose)}
+  .synth{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px}
+  .synth h3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin:14px 0 6px}
+  .synth .ok{color:var(--ok)} .synth .warn{color:var(--warn)} .synth .decide{color:var(--decide)}
+  .synth ul{margin:4px 0;padding-left:18px}
+  .final{background:linear-gradient(180deg,var(--panel),var(--panel2));
+    border:1px solid var(--accent);border-radius:14px;padding:24px;margin-top:8px}
+  .final h2{margin-top:0;color:var(--accent)}
+  .open li{color:var(--warn)}
+  footer{color:var(--muted);font-size:12px;text-align:center;margin-top:32px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>{{产品创意一句话}}</h1>
+    <div class="meta">模式 {{A/B}} · {{日期}} · 共 {{轮数}} 轮 · meetingtime 圆桌</div>
+    <div class="badges">
+      <span class="badge host">主持人/CPO</span>
+      <span class="badge">CEO</span><span class="badge">PM</span>
+      <span class="badge">技术架构</span><span class="badge">UX设计</span>
+      <span class="badge">市场增长</span><span class="badge">商业财务</span>
+      <span class="badge">数据分析</span><span class="badge">运营CS</span>
+      <span class="badge">法务合规</span><span class="badge">QA质量</span>
+      <span class="badge oppose">理性反对者</span>
+    </div>
+  </header>
+
+  <!-- ===== 每轮复制此 .round 区块 ===== -->
+  <section class="round">
+    <h2>第 {{N}} 轮 · {{主题}}</h2>
+    <div class="topic">{{主持人框定的本轮议题}}</div>
+
+    <!-- 每位成员一个 .speaker；反对者用 .speaker.oppose -->
+    <div class="speaker">
+      <div class="who">{{角色名}}</div>
+      <ul class="pts"><li>{{立场要点}}</li><li>{{对某同事的质疑}}</li></ul>
+    </div>
+    <div class="speaker oppose">
+      <div class="who">理性反对者</div>
+      <ul class="pts"><li>{{对本轮共识的最强反驳}}</li></ul>
+    </div>
+
+    <div class="synth">
+      <h3 class="ok">✅ 共识</h3><ul><li>{{...}}</li></ul>
+      <h3 class="warn">⚠️ 未决分歧</h3><ul><li>{{...}}</li></ul>
+      <h3 class="decide">❓ 与用户达成的决定</h3><ul><li>{{用户拍板内容}}</li></ul>
+    </div>
+  </section>
+  <!-- ===== /每轮 ===== -->
+
+  <section class="final">
+    <h2>最终共识全景</h2>
+    <ul><li>{{...}}</li></ul>
+    <h3 class="warn">仍开放的问题</h3>
+    <ul class="open"><li>{{...}}</li></ul>
+  </section>
+
+  <footer>由 meetingtime 生成 · 下一步：将 requirements.md 喂给 superpowers /brainstorm</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "tonylu6-marketplace",
+  "owner": {
+    "name": "TonyLu6",
+    "url": "https://github.com/TonyLu6"
+  },
+  "metadata": {
+    "description": "TonyLu6 的 Claude Code 插件市场。当前提供 meetingtime——产品圆桌会议编排插件。"
+  },
+  "plugins": [
+    {
+      "name": "meetingtime",
+      "source": "./plugins/meetingtime",
+      "description": "模拟 12 人公司核心团队 + 理性反对者的产品圆桌会议：多轮多维度辩论一个创意，每轮与你对齐，产出议论纲领 HTML + 给 superpowers /brainstorm 的项目需求描述。内置 126 个专家提示词，完全自包含。",
+      "version": "1.0.0",
+      "author": {
+        "name": "TonyLu6",
+        "url": "https://github.com/TonyLu6"
+      },
+      "homepage": "https://github.com/TonyLu6/meetingtime",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

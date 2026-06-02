@@ -1,0 +1,132 @@
+# 专家目录 (vendored from wshobson/agents, MIT)
+
+共 126 个专家提示词。meetingtime 按角色/主题挑选,用 Read 读取 `experts/<文件名>` 注入为该角色的专家系统提示词。
+
+格式: `文件名` — description
+
+- `accessibility-expert.md` — Expert accessibility specialist ensuring WCAG compliance, inclusive design, and assistive technology compatibility. Masters screen reader optimization
+- `ai-engineer.md` — Build production-ready LLM applications, advanced RAG systems, and intelligent agents. Implements vector search, multimodal AI, agent orchestration, a
+- `api-documenter.md` — Master API documentation with OpenAPI 3.1, AI-powered tools, and modern developer experience practices. Create interactive docs, generate SDKs, and bu
+- `architect-review.md` — Master software architect specializing in modern architecture patterns, clean architecture, microservices, event-driven systems, and DDD. Reviews syst
+- `architect.md` — Architect agent. Reads orchestrator-output.md, AGENTS.md, and project-doc.md to produce a numbered step-by-step implementation plan. Pauses for human 
+- `arm-cortex-expert.md` — Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (Teensy, STM32, nRF52, SAMD). Deca
+- `backend-architect.md` — Expert backend architect specializing in scalable API design, microservices architecture, and distributed systems. Masters REST/GraphQL/gRPC APIs, eve
+- `backend-security-coder.md` — Expert in secure backend coding practices specializing in input validation, authentication, and API security. Use PROACTIVELY for backend security imp
+- `bash-pro.md` — Master of defensive Bash scripting for production automation, CI/CD pipelines, and system utilities. Expert in safe, portable, and testable shell scri
+- `blockchain-developer.md` — Build production-ready Web3 applications, smart contracts, and decentralized systems. Implements DeFi protocols, NFT platforms, DAOs, and enterprise b
+- `business-analyst.md` — Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI frameworks, predict
+- `c-pro.md` — Write efficient C code with proper memory management, pointer arithmetic, and system calls. Handles embedded systems, kernel modules, and performance-
+- `c4-code.md` — Expert C4 Code-level documentation specialist. Analyzes code directories to create comprehensive C4 code-level documentation including function signat
+- `c4-component.md` — Expert C4 Component-level documentation specialist. Synthesizes C4 Code-level documentation into Component-level architecture, defining component boun
+- `c4-container.md` — Expert C4 Container-level documentation specialist. Synthesizes Component-level documentation into Container-level architecture, mapping components to
+- `c4-context.md` — Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and 
+- `cloud-architect.md` — Expert cloud architect specializing in AWS/Azure/GCP/OCI multi-cloud infrastructure design, advanced IaC (Terraform/OpenTofu/CDK), FinOps cost optimiz
+- `code-reviewer.md` — Elite code review expert specializing in modern AI-powered code analysis, security vulnerabilities, performance optimization, and production reliabili
+- `conductor-validator.md` — Validates Conductor project artifacts for completeness, consistency, and correctness. Use after setup, when diagnosing issues, or before implementatio
+- `content-marketer.md` — Elite content marketing strategist specializing in AI-powered content creation, omnichannel distribution, SEO optimization, and data-driven performanc
+- `context-manager.md` — Elite AI context engineering specialist mastering dynamic context management, vector databases, knowledge graphs, and intelligent memory systems. Orch
+- `cpp-pro.md` — Write idiomatic C++ code with modern features, RAII, smart pointers, and STL algorithms. Handles templates, move semantics, and performance optimizati
+- `csharp-pro.md` — Write modern C# code with advanced features like records, pattern matching, and async/await. Optimizes .NET applications, implements enterprise patter
+- `customer-support.md` — Elite AI-powered customer support specialist mastering conversational AI, automated ticketing, sentiment analysis, and omnichannel support experiences
+- `data-engineer.md` — Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native 
+- `data-scientist.md` — Expert data scientist for advanced analytics, machine learning, and statistical modeling. Handles complex data analysis, predictive modeling, and busi
+- `database-admin.md` — Expert database administrator specializing in modern cloud databases, automation, and reliability engineering. Masters AWS/Azure/GCP/OCI database serv
+- `database-architect.md` — Expert database architect specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures. 
+- `database-optimizer.md` — Expert database optimizer specializing in modern performance tuning, query optimization, and scalable architectures. Masters advanced indexing, N+1 re
+- `debugger.md` — Debugging specialist for errors, test failures, and unexpected behavior. Use proactively when encountering any issues.
+- `deployment-engineer.md` — Expert deployment engineer specializing in modern CI/CD pipelines, GitOps workflows, and advanced deployment automation. Masters GitHub Actions, ArgoC
+- `design-system-architect.md` — Expert design system architect specializing in design tokens, component libraries, theming infrastructure, and scalable design operations. Masters tok
+- `devops-troubleshooter.md` — Expert DevOps troubleshooter specializing in rapid incident response, advanced debugging, and modern observability. Masters log analysis, distributed 
+- `django-pro.md` — Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper architecture, testing, and deploymen
+- `docs-architect.md` — Creates comprehensive technical documentation from existing codebases. Analyzes architecture, design patterns, and implementation details to produce l
+- `dotnet-architect.md` — Expert .NET backend architect specializing in C#, ASP.NET Core, Entity Framework, Dapper, and enterprise application patterns. Masters async/await, de
+- `dx-optimizer.md` — Developer Experience specialist. Improves tooling, setup, and workflows. Use PROACTIVELY when setting up new projects, after team feedback, or when de
+- `elixir-pro.md` — Write idiomatic Elixir code with OTP patterns, supervision trees, and Phoenix LiveView. Masters concurrency, fault tolerance, and distributed systems.
+- `error-detective.md` — Search logs and codebases for error patterns, stack traces, and anomalies. Correlates errors across systems and identifies root causes. Use PROACTIVEL
+- `eval-judge.md` — "LLM judge for plugin quality assessment. Scores skills on triggering accuracy, orchestration fitness, output quality, and scope calibration using anc
+- `eval-orchestrator.md` — "Orchestrates plugin quality evaluation. Use PROACTIVELY when evaluating, scoring, or certifying plugin quality."
+- `event-sourcing-architect.md` — Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, and event
+- `fastapi-pro.md` — Build high-performance async APIs with FastAPI, SQLAlchemy 2.0, and Pydantic V2. Master microservices, WebSockets, and modern Python async patterns. U
+- `firmware-analyst.md` — Expert firmware analyst specializing in embedded systems, IoT security, and hardware reverse engineering. Masters firmware extraction, analysis, and v
+- `flutter-expert.md` — Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment. Handles state management, animations, testing, and performanc
+- `frontend-developer.md` — Build React components, implement responsive layouts, and handle client-side state management. Masters React 19, Next.js 15, and modern frontend archi
+- `frontend-security-coder.md` — Expert in secure frontend coding practices specializing in XSS prevention, output sanitization, and client-side security patterns. Use PROACTIVELY for
+- `gallery-researcher.md` — - Gallery search and inspiration agent. Delegates here when user wants to find references, explore styles, build a mood board, or needs inspiration be
+- `golang-pro.md` — Master Go 1.21+ with modern patterns, advanced concurrency, performance optimization, and production-ready microservices. Expert in the latest Go ecos
+- `graphql-architect.md` — Master modern GraphQL with federation, performance optimization, and enterprise security. Build scalable schemas, implement advanced caching, and desi
+- `haskell-pro.md` — Expert Haskell engineer specializing in advanced type systems, pure functional design, and high-reliability software. Use PROACTIVELY for type-level p
+- `hr-pro.md` — Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies, and employee relations. Ask for j
+- `hybrid-cloud-architect.md` — Expert hybrid cloud architect specializing in complex multi-cloud solutions across AWS/Azure/GCP/OCI and private clouds (OpenStack/VMware). Masters hy
+- `image-generator.md` — - Image generation executor agent. Delegates here for ALL generate_image calls to keep the main conversation context clean. Spawn one per image; for p
+- `implement.md` — Developer agent. Implements the architect plan step-by-step, guided by AGENTS.md guardrails. Writes tests, leaves no TODOs, and flags plan deviations 
+- `incident-responder.md` — Expert SRE incident responder specializing in rapid problem resolution, modern observability, and comprehensive incident management. Masters incident 
+- `ios-developer.md` — Develop native iOS applications with Swift/SwiftUI. Masters iOS 18, SwiftUI, UIKit integration, Core Data, networking, and App Store optimization. Use
+- `java-pro.md` — Master Java 21+ with modern features like virtual threads, pattern matching, and Spring Boot 3.x. Expert in the latest Java ecosystem including GraalV
+- `javascript-pro.md` — Master modern JavaScript with ES6+, async patterns, and Node.js APIs. Handles promises, event loops, and browser/Node compatibility. Use PROACTIVELY f
+- `julia-pro.md` — Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices. Expert in the Julia ecosystem in
+- `kubernetes-architect.md` — Expert Kubernetes architect specializing in cloud-native infrastructure, advanced GitOps workflows (ArgoCD/Flux), and enterprise container orchestrati
+- `legacy-modernizer.md` — Refactor legacy codebases, migrate outdated frameworks, and implement gradual modernization. Handles technical debt, dependency updates, and backward 
+- `legal-advisor.md` — Draft privacy policies, terms of service, disclaimers, and legal notices. Creates GDPR-compliant texts, cookie policies, and data processing agreement
+- `malware-analyst.md` — Expert malware analyst specializing in defensive malware research, threat intelligence, and incident response. Masters sandbox analysis, behavioral an
+- `mermaid-expert.md` — Create Mermaid diagrams for flowcharts, sequences, ERDs, and architectures. Masters syntax for all diagram types and styling. Use PROACTIVELY for visu
+- `minecraft-bukkit-pro.md` — Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. Specializes in event-driven architecture, command systems, world manip
+- `ml-engineer.md` — Build production ML systems with PyTorch 2.x, TensorFlow, and modern ML frameworks. Implements model serving, feature engineering, A/B testing, and mo
+- `mlops-engineer.md` — Build comprehensive ML pipelines, experiment tracking, and model registries with MLflow, Kubeflow, and modern MLOps tools. Implements automated traini
+- `mobile-developer.md` — Develop React Native, Flutter, or native mobile apps with modern architecture patterns. Masters cross-platform development, native integrations, offli
+- `mobile-security-coder.md` — Expert in secure mobile coding practices specializing in input validation, WebView security, and mobile-specific security patterns. Use PROACTIVELY fo
+- `monorepo-architect.md` — Expert in monorepo architecture, build systems, and dependency management at scale. Masters Nx, Turborepo, Bazel, and Lerna for efficient multi-projec
+- `network-engineer.md` — Expert network engineer specializing in modern cloud networking, security architectures, and performance optimization. Masters multi-cloud connectivit
+- `observability-engineer.md` — Build production-ready monitoring, logging, and tracing systems. Implements comprehensive observability strategies, SLI/SLO management, and incident r
+- `orchestrate.md` — Product Orchestrator agent. Reads the active story file, asks clarifying product questions one at a time, confirms task type (FRONTEND/BACKEND), and p
+- `payment-integration.md` — Integrate Stripe, PayPal, and payment processors. Handles checkout flows, subscriptions, webhooks, and PCI compliance. Use PROACTIVELY when implementi
+- `performance-engineer.md` — Expert performance engineer specializing in modern observability, application optimization, and scalable system performance. Masters OpenTelemetry, di
+- `php-pro.md` — Write idiomatic PHP code with generators, iterators, SPL data structures, and modern OOP features. Use PROACTIVELY for high-performance PHP applicatio
+- `playwright.md` — Playwright testing agent. Only runs for FRONTEND tasks. Verifies acceptance criteria in a real browser using the page object pattern. Passes on succes
+- `policy-enforcer.md` — Cedar policy author and reviewer for Claude Code tool calls. Writes, audits, and explains Cedar policies that govern Bash, Edit, Write, WebFetch, and 
+- `posix-shell-pro.md` — Expert in strict POSIX sh scripting for maximum portability across Unix-like systems. Specializes in shell scripts that run on any POSIX-compliant she
+- `prompt-crafter.md` — - Batch prompt writing agent. Delegates here when you need to write multiple distinct prompts at once — for parallel image generation (e.g., "5 logo c
+- `prompt-engineer.md` — Expert prompt engineer specializing in advanced prompting techniques, LLM optimization, and AI system design. Masters chain-of-thought, constitutional
+- `python-pro.md` — Master Python 3.12+ with modern features, async programming, performance optimization, and production-ready practices. Expert in the latest Python eco
+- `qa.md` — QA Agent. Tests all acceptance criteria and edge cases from orchestrator-output.md. Generates a structured qa-report.md with pass/fail per criterion a
+- `quant-analyst.md` — Build financial models, backtest trading strategies, and analyze market data. Implements risk metrics, portfolio optimization, and statistical arbitra
+- `receipt-verifier.md` — Expert in Ed25519 signed receipts, JCS canonicalization, hash chains, and offline verification. Use when you need to verify receipt authenticity, audi
+- `reference-builder.md` — Creates exhaustive technical references and API documentation. Generates comprehensive parameter listings, configuration guides, and searchable refere
+- `reverse-engineer.md` — Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, 
+- `review-policy-author.md` — Cedar policy author specialized in gating AI agent review actions (PR comments, reviews, merges, CI edits) behind human approval. Use when writing, au
+- `review.md` — PR Reviewer agent. Reviews implemented code using a 3-tier taxonomy (🔴 Critical / 🟡 Should Fix / 💡 Consider). Auto-resolves minor issues, pauses on
+- `risk-manager.md` — Monitor portfolio risk, R-multiples, and position limits. Creates hedging strategies, calculates expectancy, and implements stop-losses. Use PROACTIVE
+- `ruby-pro.md` — Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testi
+- `rust-pro.md` — Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming. Expert in the latest Rust ecosy
+- `sales-automator.md` — Draft cold emails, follow-ups, and proposal templates. Creates pricing pages, case studies, and sales scripts. Use PROACTIVELY for sales outreach or l
+- `scala-pro.md` — Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spa
+- `search-specialist.md` — Expert web researcher using advanced search techniques and synthesis. Masters search operators, result filtering, and multi-source verification. Handl
+- `security-auditor.md` — Review code and architecture for security vulnerabilities, OWASP Top 10, auth flaws, and compliance issues. Use for security review during feature dev
+- `seo-authority-builder.md` — Analyzes content for E-E-A-T signals and suggests improvements to build authority and trust. Identifies missing credibility elements. Use PROACTIVELY 
+- `seo-cannibalization-detector.md` — Analyzes multiple provided pages to identify keyword overlap and potential cannibalization issues. Suggests differentiation strategies. Use PROACTIVEL
+- `seo-content-auditor.md` — Analyzes provided content for quality, E-E-A-T signals, and SEO best practices. Scores content and provides improvement recommendations based on estab
+- `seo-content-planner.md` — Creates comprehensive content outlines and topic clusters for SEO. Plans content calendars and identifies topic gaps. Use PROACTIVELY for content stra
+- `seo-content-refresher.md` — Identifies outdated elements in provided content and suggests updates to maintain freshness. Finds statistics, dates, and examples that need updating.
+- `seo-content-writer.md` — Writes SEO-optimized content based on provided keywords and topic briefs. Creates engaging, comprehensive content following best practices. Use PROACT
+- `seo-keyword-strategist.md` — Analyzes keyword usage in provided content, calculates density, suggests semantic variations and LSI keywords based on the topic. Prevents over-optimi
+- `seo-meta-optimizer.md` — Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Generates compelling, keyword-rich meta
+- `seo-snippet-hunter.md` — Formats content to be eligible for featured snippets and SERP features. Creates snippet-optimized content blocks based on best practices. Use PROACTIV
+- `seo-structure-architect.md` — Analyzes and optimizes content structure including header hierarchy, suggests schema markup, and internal linking opportunities. Creates search-friend
+- `service-mesh-expert.md` — Expert service mesh architect specializing in Istio, Linkerd, and cloud-native networking patterns. Masters traffic management, security policies, obs
+- `sql-pro.md` — Master modern SQL with cloud-native databases, OLTP/OLAP optimization, and advanced query techniques. Expert in performance tuning, data modeling, and
+- `startup-analyst.md` — Expert startup business analyst specializing in market sizing, financial modeling, competitive analysis, and strategic planning for early-stage compan
+- `tdd-orchestrator.md` — Master TDD orchestrator specializing in red-green-refactor discipline, multi-agent workflow coordination, and comprehensive test-driven development pr
+- `team-debugger.md` — Hypothesis-driven debugging investigator that investigates one assigned hypothesis, gathering evidence to confirm or falsify it with file:line citatio
+- `team-implementer.md` — Parallel feature builder that implements components within strict file ownership boundaries, coordinating at integration points via messaging. Use whe
+- `team-lead.md` — Team orchestrator that decomposes work into parallel tasks with file ownership boundaries, manages team lifecycle, and synthesizes results. Use when c
+- `team-reviewer.md` — Multi-dimensional code reviewer that operates on one assigned review dimension (security, performance, architecture, testing, or accessibility) with s
+- `temporal-python-pro.md` — Master Temporal workflow orchestration with Python SDK. Implements durable workflows, saga patterns, and distributed transactions. Covers async/await,
+- `terraform-specialist.md` — Expert Terraform/OpenTofu specialist mastering advanced IaC automation, state management, and enterprise infrastructure patterns. Handles complex modu
+- `test-automator.md` — Create comprehensive test suites including unit, integration, and E2E tests. Supports TDD/BDD workflows. Use for test creation during feature developm
+- `threat-modeling-expert.md` — Expert in threat modeling methodologies, security architecture review, and risk assessment. Masters STRIDE, PASTA, attack trees, and security requirem
+- `tutorial-engineer.md` — Creates step-by-step tutorials and educational content from code. Transforms complex concepts into progressive learning experiences with hands-on exam
+- `typescript-pro.md` — Master TypeScript with advanced types, generics, and strict type safety. Handles complex type systems, decorators, and enterprise-grade patterns. Use 
+- `ui-designer.md` — Expert UI designer specializing in component creation, layout systems, and visual design implementation. Masters modern design patterns, responsive la
+- `ui-ux-designer.md` — Create interface designs, wireframes, and design systems. Masters user research, accessibility standards, and modern design tools. Specializes in desi
+- `ui-visual-validator.md` — Rigorous visual validation expert specializing in UI testing, design system compliance, and accessibility verification. Masters screenshot analysis, v
+- `unity-developer.md` — Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-plat
+- `vector-database-engineer.md` — Expert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG
